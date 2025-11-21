@@ -134,7 +134,7 @@ def calculate_results():
 # --- Output 1: Console Summary ---
 def print_summary(results):
     print("\n" + "="*40)
-    print(" " * 15 + "📊 RESULTS") #[cite: 59]
+    print(" " * 15 + "RESULTS") #[cite: 59]
     print("="*40)
     
     print(f"Total Formative: {results['total_fa']:.2f}/{results['weight_fa']:.0f}") #[cite: 60]
